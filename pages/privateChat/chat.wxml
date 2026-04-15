@@ -1,0 +1,19 @@
+<view class="page">
+  <scroll-view class="messages" scroll-y="true" scroll-with-animation="true" scroll-into-view="{{scrollIntoView}}">
+    <view wx:if="{{!list.length}}" class="empty">发一条消息开始聊天</view>
+    <block wx:for="{{list}}" wx:key="id">
+      <view id="msg-{{item.id}}" class="row {{item.isSelf ? 'row-self' : 'row-other'}}">
+        <image wx:if="{{!item.isSelf}}" class="avatar" src="{{item.sendUserPhoto || '/static/center/face.jpeg'}}" mode="aspectFill"></image>
+        <view class="bubble-wrap {{item.isSelf ? 'bubble-wrap-self' : ''}}">
+          <text class="meta">{{item.displayTime}}</text>
+          <view class="bubble {{item.isSelf ? 'bubble-self' : 'bubble-other'}}">{{item.messageContent}}</view>
+        </view>
+        <image wx:if="{{item.isSelf}}" class="avatar" src="{{userInfo.photo || '/static/center/face.jpeg'}}" mode="aspectFill"></image>
+      </view>
+    </block>
+  </scroll-view>
+  <view class="composer">
+    <input class="input" value="{{content}}" placeholder="输入私聊内容" cursor-spacing="24" bindinput="onInput" confirm-type="send" bindconfirm="sendMessage" />
+    <view class="send" bindtap="sendMessage">发送</view>
+  </view>
+</view>

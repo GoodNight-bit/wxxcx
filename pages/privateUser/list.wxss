@@ -1,0 +1,84 @@
+.page {
+  min-height: 100vh;
+  background: #f4f6f8;
+  padding: 24rpx;
+  box-sizing: border-box;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+  background: #ffffff;
+  border-radius: 20rpx;
+  box-shadow: 0 8rpx 24rpx rgba(24, 39, 75, 0.08);
+}
+
+.avatar {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: #d8dee6;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  margin-left: 24rpx;
+}
+
+.topline,
+.bottomline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.name {
+  font-size: 30rpx;
+  color: #1f2933;
+  font-weight: 600;
+}
+
+.time {
+  margin-left: 24rpx;
+  font-size: 22rpx;
+  color: #7b8794;
+}
+
+.bottomline {
+  margin-top: 14rpx;
+}
+
+.message {
+  flex: 1;
+  min-width: 0;
+  font-size: 24rpx;
+  color: #52606d;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.badge {
+  min-width: 36rpx;
+  height: 36rpx;
+  padding: 0 10rpx;
+  margin-left: 20rpx;
+  border-radius: 18rpx;
+  background: #e85d75;
+  color: #ffffff;
+  font-size: 22rpx;
+  line-height: 36rpx;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.empty {
+  padding: 120rpx 0;
+  text-align: center;
+  color: #7b8794;
+  font-size: 28rpx;
+}

@@ -1,0 +1,94 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/register/register",
+    "pages/forget/forget",
+    "pages/center/center",
+    "pages/user-info/userinfo",
+    "pages/chat/list",
+    "pages/chat/add-or-update",
+    "pages/chat/detail",
+    "pages/privateUser/list",
+    "pages/privateChat/chat",
+    "pages/post/post-index",
+    "pages/post/post-detail",
+    "pages/post/post-my",
+    "pages/post/post-add-or-update",
+    "pages/teamJoin/list",
+    "pages/teamJoin/add-or-update",
+    "pages/teamJoin/detail",
+    "pages/announcement/list",
+    "pages/announcement/add-or-update",
+    "pages/announcement/detail",
+    "pages/team/list",
+    "pages/team/add-or-update",
+    "pages/team/detail",
+    "pages/teamComment/list",
+    "pages/teamComment/add-or-update",
+    "pages/teamComment/detail",
+    "pages/user/list",
+    "pages/user/add-or-update",
+    "pages/user/detail",
+    "pages/news/list",
+    "pages/news/add-or-update",
+    "pages/news/detail",
+    "pages/newsCollection/list",
+    "pages/newsCollection/add-or-update",
+    "pages/newsCollection/detail",
+    "pages/newsComment/list",
+    "pages/newsComment/add-or-update",
+    "pages/newsComment/detail",
+    "pages/login/login"
+  ],
+  "subPackages": [],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "大学生搭子通",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#000000",
+    "selectedColor": "#bcceda",
+    "borderStyle": "black",
+    "backgroundColor": "#96b8c4",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/tabs/index.png",
+        "selectedIconPath": "static/tabs/index1.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/team/list",
+        "iconPath": "static/tabs/type.png",
+        "selectedIconPath": "static/tabs/type1.png",
+        "text": "搭子广场"
+      },
+      {
+        "pagePath": "pages/news/list",
+        "iconPath": "static/tabs/type.png",
+        "selectedIconPath": "static/tabs/type1.png",
+        "text": "校园资讯"
+      },
+      {
+        "pagePath": "pages/post/post-index",
+        "iconPath": "static/tabs/order.png",
+        "selectedIconPath": "static/tabs/order1.png",
+        "text": "交流社区"
+      },
+      {
+        "pagePath": "pages/center/center",
+        "iconPath": "static/tabs/mine.png",
+        "selectedIconPath": "static/tabs/mine1.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "usingComponents": {
+    "uni-load-more": "/components/mescroll-uni/mescroll-uni",
+    "mescroll-uni": "/components/mescroll-uni/mescroll-uni",
+    "uni-popup": "/components/uni-popup/uni-popup"
+  }
+}
+
